@@ -1,6 +1,6 @@
 # LumaxView
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md) · Español · [日本語](README.ja.md) · [한국어](README.ko.md)
+[English](../../README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md) · Español · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 **Un visor de imágenes nativo y ligero para Mac, de la familia LumaView.**
 

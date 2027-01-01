@@ -1,6 +1,6 @@
 # LumaxView
 
-[English](README.md) · [简体中文](docs/i18n/README.zh-CN.md) · [Français](docs/i18n/README.fr.md) · [Русский](docs/i18n/README.ru.md) · [Español](README.es.md) · 日本語 · [한국어](docs/i18n/README.ko.md)
+[English](../../README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Español](README.es.md) · 日本語 · [한국어](README.ko.md)
 
 **LumaView から生まれた、軽量で使いやすい Mac ネイティブの画像ビューア。**
 

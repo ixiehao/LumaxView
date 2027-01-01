@@ -1,6 +1,6 @@
 # LumaxView
 
-[English](README.md) · 简体中文 · [Français](docs/i18n/README.fr.md) · [Русский](docs/i18n/README.ru.md) · [Español](README.es.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)
+[English](../../README.md) · 简体中文 · [Français](README.fr.md) · [Русский](README.ru.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 **源自 LumaView 的轻巧、便捷的 Mac 原生看图软件。**
 

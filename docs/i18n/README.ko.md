@@ -1,6 +1,6 @@
 # LumaxView
 
-[English](README.md) · [简体中文](docs/i18n/README.zh-CN.md) · [Français](docs/i18n/README.fr.md) · [Русский](docs/i18n/README.ru.md) · [Español](README.es.md) · [日本語](docs/i18n/README.ja.md) · 한국어
+[English](../../README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Español](README.es.md) · [日本語](README.ja.md) · 한국어
 
 **LumaView 제품군에서 선보이는 가볍고 편리한 Mac 네이티브 이미지 뷰어.**
 
